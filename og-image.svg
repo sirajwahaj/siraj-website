@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0e1a"/>
+      <stop offset="100%" style="stop-color:#1a1040"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#6366f1"/>
+      <stop offset="100%" style="stop-color:#a855f7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="60" y="520" width="200" height="4" rx="2" fill="url(#accent)"/>
+  <text x="60" y="240" font-family="Inter, system-ui, sans-serif" font-size="72" font-weight="900" fill="#e2e8f0">Sirajulhaq Wahaj</text>
+  <text x="60" y="320" font-family="Inter, system-ui, sans-serif" font-size="32" font-weight="600" fill="#94a3b8">DevOps Engineer</text>
+  <text x="60" y="380" font-family="JetBrains Mono, monospace" font-size="20" font-weight="400" fill="#6366f1">Kubernetes · GCP · CI/CD · Helm · Docker</text>
+  <text x="60" y="440" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="400" fill="#64748b">Malmö, Sweden · Open to opportunities</text>
+  <text x="60" y="560" font-family="JetBrains Mono, monospace" font-size="16" fill="#64748b">sirajwahaj.github.io/siraj-website</text>
+</svg>

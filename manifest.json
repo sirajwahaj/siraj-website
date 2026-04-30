@@ -1,0 +1,16 @@
+{
+  "name": "Sirajulhaq Wahaj",
+  "short_name": "SW Portfolio",
+  "description": "DevOps Engineer portfolio — Kubernetes, GCP, CI/CD, Helm",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0a0e1a",
+  "theme_color": "#6366f1",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%236366f1' width='100' height='100' rx='20'/><text y='70' x='15' font-size='60' fill='white' font-family='monospace' font-weight='bold'>SW</text></svg>",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
